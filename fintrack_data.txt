@@ -1,0 +1,4 @@
+S "80% of income"
+T "Income" 3000 "Shopping" "" "2026-12"
+T "Expense" 2000 "Transport" "" "2026-12"
+T "Expense" 2000 "Transport" "" "2026-12"
